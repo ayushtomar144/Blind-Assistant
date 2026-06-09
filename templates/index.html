@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blind Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>👁️ Blind Assistant</h1>
+    <p class="tagline">Helping the visually impaired navigate the world</p>
+
+    <video id="camera" autoplay playsinline></video>
+
+    <p id="status">Initializing camera...</p>
+
+    <button id="toggleBtn">Stop Detection</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
